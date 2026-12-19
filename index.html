@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jooney — Support &amp; Help Center</title>
+  <meta name="description" content="Official support and help center for Jooney — private, offline-first personal finance &amp; expense tracker for iPhone." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --subtle: #eff4ff;
+      --primary: #10b981;
+      --primary-deep: #006c49;
+      --primary-soft: #ecfdf5;
+      --text: #0b1c30;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --hero-start: #0f172a;
+      --hero-end: #113837;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      box-shadow: 0 4px 10px rgba(0, 108, 73, 0.18);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary-deep);
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--hero-start), var(--hero-end));
+      color: #ffffff;
+      border-radius: 24px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.16);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+    .hero img {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 10px 24px rgba(16, 185, 129, 0.28);
+    }
+    .hero-text { flex: 1; min-width: 220px; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #6ffbbe;
+      background: rgba(16, 185, 129, 0.2);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .hero h1 {
+      font-size: 26px;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+    .hero p {
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 15px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      font-size: 18px;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-deep);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      margin-top: 4px;
+    }
+    .contact-btn:hover { background: #005236; }
+    .faq-item {
+      padding: 14px 0;
+      border-top: 1px solid var(--border);
+    }
+    .faq-item:first-of-type { border-top: none; padding-top: 4px; }
+    .faq-q {
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+    .faq-a {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 20px 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+    footer a { color: var(--primary-deep); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="Jooney App Icon" />
+        <span>Jooney</span>
+      </a>
+      <div class="nav-links">
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <img src="assets/icon.png" alt="Jooney" />
+      <div class="hero-text">
+        <span class="badge">100% Private • Offline-First iOS App</span>
+        <h1>Jooney Support Center</h1>
+        <p>Trung tâm hỗ trợ chính thức cho ứng dụng quản lý chi tiêu cá nhân Jooney trên iPhone.</p>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Liên hệ hỗ trợ / Contact Support</h2>
+      <p>
+        Nếu bạn gặp sự cố, cần hướng dẫn sử dụng hoặc muốn góp ý tính năng cho <strong>Jooney</strong>, vui lòng gửi email cho chúng tôi. Chúng tôi thường phản hồi trong vòng 24–48 giờ.<br />
+        <em>Need help, found a bug, or have feature feedback for Jooney? Reach out anytime — we typically respond within 24–48 hours.</em>
+      </p>
+      <a class="contact-btn" href="mailto:thienxeko1909@gmail.com?subject=Jooney%20App%20Support">
+        Email: thienxeko1909@gmail.com
+      </a>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>Câu hỏi thường gặp / FAQ</h2>
+
+      <div class="faq-item">
+        <div class="faq-q">1. Dữ liệu tài chính của tôi được lưu ở đâu? / Where is my data stored?</div>
+        <p class="faq-a">
+          Toàn bộ giao dịch, ví, ngân sách và cài đặt được lưu 100% cục bộ trên iPhone của bạn. Jooney không yêu cầu đăng nhập và không tải dữ liệu lên máy chủ bên ngoài.<br />
+          <em>All transactions, wallets, budgets, and settings stay 100% locally on your iPhone. No account or cloud upload is required.</em>
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">2. Làm sao bật ghi chi tiêu tự động từ Email ngân hàng? / How does Bank Email auto-logging work?</div>
+        <p class="faq-a">
+          Vào <strong>Cài Đặt → Hướng dẫn ghi tự động</strong> hoặc <strong>Email ngân hàng tự động</strong> ngay trong Jooney để xem hướng dẫn trực quan 5 bước tạo tự động hóa bằng ứng dụng Phím tắt (Apple Shortcuts) của iPhone.<br />
+          <em>Open Settings → Auto-record guide inside Jooney for a visual 5-step Apple Shortcuts setup walkthrough.</em>
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">3. Làm sao xuất báo cáo chi tiêu? / How do I export reports?</div>
+        <p class="faq-a">
+          Mở tab <strong>Biểu Đồ</strong>, chọn kỳ báo cáo mong muốn rồi chạm vào <strong>Xuất báo cáo</strong> để tạo file CSV hoặc PDF chia sẻ trực tiếp.<br />
+          <em>Open the Statistics tab, pick your desired month, and tap Export Report to generate CSV or PDF files.</em>
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">4. Quyền Camera, Micro và Thông báo được dùng để làm gì? / Why does Jooney ask for permissions?</div>
+        <p class="faq-a">
+          Tất cả quyền đều hoàn toàn tùy chọn và chỉ xử lý trực tiếp trên thiết bị: Camera/Ảnh để quét hóa đơn OCR hoặc đổi avatar, Micro/Giọng nói để nhập chi tiêu bằng lời nói, Thông báo để nhắc ghi chép và cảnh báo hạn mức.<br />
+          <em>All permissions are strictly optional and processed on-device: Camera/Photos for receipt OCR or profile avatar, Microphone/Speech for voice entry, and Notifications for local reminders &amp; budget alerts.</em>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Jooney &bull; <a href="privacy.html">Privacy Policy / Chính sách quyền riêng tư</a></p>
+    </footer>
+  </div>
+</body>
+</html>
