@@ -138,6 +138,107 @@
       margin-top: 4px;
     }
     .contact-btn:hover { background: #005236; }
+    .demo-layout {
+      display: grid;
+      grid-template-columns: minmax(220px, 270px) 1fr;
+      gap: 24px;
+      align-items: start;
+      margin-top: 16px;
+    }
+    @media (max-width: 640px) {
+      .demo-layout {
+        grid-template-columns: 1fr;
+      }
+      .phone-frame {
+        max-width: 280px;
+        margin: 0 auto;
+      }
+    }
+    .phone-frame {
+      background: #0f172a;
+      padding: 8px;
+      border-radius: 32px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.2);
+      border: 1.5px solid rgba(15, 23, 42, 0.14);
+    }
+    .phone-frame video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 660 / 1434;
+      border-radius: 25px;
+      background: #0b1220;
+    }
+    .chapter-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .chapter-btn {
+      width: 100%;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      text-align: left;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .chapter-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .chapter-time {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary-deep);
+      background: var(--primary-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+    .chapter-text strong {
+      display: block;
+      font-size: 14px;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+    .chapter-text span {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .demo-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .secondary-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary-soft);
+      color: var(--primary-deep);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 10px 14px;
+      border-radius: 10px;
+    }
+    .secondary-btn:hover { background: #d1fae5; }
+    .demo-meta {
+      font-size: 12px;
+      color: var(--muted);
+    }
     .faq-item {
       padding: 14px 0;
       border-top: 1px solid var(--border);
@@ -176,6 +277,7 @@
         <span>Jooney</span>
       </a>
       <div class="nav-links">
+        <a href="#demo">Demo Video</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
     </nav>
@@ -186,6 +288,96 @@
         <span class="badge">100% Private • Offline-First iOS App</span>
         <h1>Jooney Support Center</h1>
         <p>Trung tâm hỗ trợ chính thức cho ứng dụng quản lý chi tiêu cá nhân Jooney trên iPhone.</p>
+      </div>
+    </section>
+
+    <section class="card" id="demo">
+      <h2>Video Demo Thao Tác / App Walkthrough Demo</h2>
+      <p>
+        Xem nhanh luồng sử dụng thực tế của <strong>Jooney</strong> trên iPhone (28 giây): quản lý sổ cái, ghi chép giao dịch mới, quản lý đa ví, biểu đồ thống kê, thiết lập tự động qua Apple Shortcuts và giao diện Dark Mode.<br />
+        <em>Quick 28-second walkthrough recorded live on iOS showing Ledger overview, adding a transaction, Wallets, Statistics charts, Apple Shortcuts email auto-logging guide, and Dark Mode.</em>
+      </p>
+
+      <div class="demo-layout">
+        <div class="phone-frame">
+          <video
+            id="jooney-demo-video"
+            controls
+            playsinline
+            preload="metadata"
+            poster="assets/jooney-demo-poster.jpg"
+          >
+            <source src="assets/jooney-demo.mp4" type="video/mp4" />
+            Trình duyệt của bạn không hỗ trợ phát video HTML5.
+            <a href="assets/jooney-demo.mp4">Tải video MP4 tại đây</a>.
+          </video>
+        </div>
+
+        <div>
+          <ul class="chapter-list">
+            <li>
+              <button type="button" class="chapter-btn" data-seek="0">
+                <span class="chapter-time">0:00</span>
+                <span class="chapter-text">
+                  <strong>Sổ Cái &amp; Hạn mức tháng / Ledger Overview</strong>
+                  <span>Xem số dư, tổng thu chi và lịch sử giao dịch theo ngày.</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="chapter-btn" data-seek="3">
+                <span class="chapter-time">0:03</span>
+                <span class="chapter-text">
+                  <strong>Ghi chép giao dịch nhanh / Quick Add Transaction</strong>
+                  <span>Nhập số tiền bằng bàn phím tính nhanh, thêm ghi chú, chọn danh mục &amp; lưu ngay.</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="chapter-btn" data-seek="11.5">
+                <span class="chapter-time">0:11</span>
+                <span class="chapter-text">
+                  <strong>Quản lý Ví &amp; Tài sản ròng / Wallets &amp; Net Worth</strong>
+                  <span>Theo dõi ngân hàng, tiền mặt, ví điện tử, tiết kiệm &amp; thẻ tín dụng.</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="chapter-btn" data-seek="15">
+                <span class="chapter-time">0:15</span>
+                <span class="chapter-text">
+                  <strong>Biểu đồ &amp; Dòng tiền / Statistics &amp; Cashflow</strong>
+                  <span>Phân tích tỷ trọng danh mục, so sánh kỳ trước và xu hướng thu chi.</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="chapter-btn" data-seek="20">
+                <span class="chapter-time">0:20</span>
+                <span class="chapter-text">
+                  <strong>Tự động từ Email &amp; Shortcuts / Bank Email Automation</strong>
+                  <span>Hướng dẫn trực quan từng bước cài đặt tự động hoá trên iPhone (100% cục bộ).</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="chapter-btn" data-seek="26">
+                <span class="chapter-time">0:26</span>
+                <span class="chapter-text">
+                  <strong>Giao diện Tối / Dark Mode</strong>
+                  <span>Chuyển đổi mượt mà giữa chế độ Sáng và Tối chuẩn iOS.</span>
+                </span>
+              </button>
+            </li>
+          </ul>
+
+          <div class="demo-actions">
+            <a class="secondary-btn" href="assets/jooney-demo.mp4" target="_blank" rel="noopener">
+              Mở file MP4 trực tiếp / Open Direct MP4
+            </a>
+            <span class="demo-meta">MP4 (H.264) • 28.8s • 3.1 MB • Recorded on iPhone</span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -240,5 +432,19 @@
       <p>&copy; 2026 Jooney &bull; <a href="privacy.html">Privacy Policy / Chính sách quyền riêng tư</a></p>
     </footer>
   </div>
+  <script>
+    (function () {
+      var video = document.getElementById("jooney-demo-video");
+      if (!video) return;
+      document.querySelectorAll(".chapter-btn[data-seek]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var t = parseFloat(btn.getAttribute("data-seek") || "0");
+          video.currentTime = t;
+          var p = video.play();
+          if (p && typeof p.catch === "function") p.catch(function () {});
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
